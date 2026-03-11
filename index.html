@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>System Alert</title>
+<style>
+body{
+    background:black;
+    color:#00ff00;
+    font-family: monospace;
+    text-align:center;
+    padding-top:20%;
+}
+h1{
+    font-size:40px;
+}
+.blink{
+    animation: blink 1s infinite;
+}
+
+@keyframes blink{
+    0%{opacity:1;}
+    50%{opacity:0;}
+    100%{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<h1 class="blink">⚠ SYSTEM BREACH DETECTED ⚠</h1>
+<h2>Scanning your device...</h2>
+<p>Accessing files...</p>
+<p>Uploading data...</p>
+
+<script>
+setTimeout(function(){
+    document.body.innerHTML =
+    "<h1>😂 Relax!</h1><h2>This was just a prank.</h2><p>Created by Jatin Madan</p>";
+},5000);
+</script>
+
+</body>
+</html>
